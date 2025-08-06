@@ -1,0 +1,73 @@
+<!-- index.html - الصفحة الرئيسية لموقع PIKO.BOT بكافة الميزات -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PIKO.BOT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>PIKO.BOT مرحبا بك</h1>
+    <p>أدخل الكود للدخول:</p>
+    <input type="text" id="codeInput" placeholder="كود الدخول">
+    <button onclick="validateCode()">تسجيل الدخول</button>
+
+    <div id="featurePanel" class="hidden">
+      <h2>الوظائف الكاملة</h2>
+
+      <div class="feature">
+        <label>UID للزيارات:</label>
+        <input type="text" id="visitUid">
+        <button onclick="sendVisit()">زيارة</button>
+      </div>
+
+      <div class="feature">
+        <label>UID للايك:</label>
+        <input type="text" id="likeUid">
+        <button onclick="sendLike()">لايك</button>
+      </div>
+
+      <div class="feature">
+        <label>UID للسبام:</label>
+        <input type="text" id="spamUid">
+        <button onclick="sendSpam()">سبام</button>
+      </div>
+
+      <div class="feature">
+        <label>UID لإنشاء فريق 3:</label>
+        <input type="text" id="team3Uid">
+        <button onclick="createTeam3()">فريق 3</button>
+      </div>
+
+      <div class="feature">
+        <label>UID لإنشاء فريق 5:</label>
+        <input type="text" id="team5Uid">
+        <button onclick="createTeam5()">فريق 5</button>
+      </div>
+
+      <div class="feature">
+        <label>UID لإنشاء فريق 6:</label>
+        <input type="text" id="team6Uid">
+        <button onclick="createTeam6()">فريق 6</button>
+      </div>
+
+      <div class="feature">
+        <label>UID لحالة اللاعب:</label>
+        <input type="text" id="statusUid">
+        <button onclick="checkStatus()">عرض الحالة</button>
+      </div>
+
+      <div class="feature">
+        <label>UID لمعلومات اللاعب:</label>
+        <input type="text" id="infoUid">
+        <button onclick="getInfo()">معلومات</button>
+      </div>
+    </div>
+
+    <p id="status"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
